@@ -1,8 +1,112 @@
-body {
-    font-family: Arial, Helvetica, sans-serif;
+/* ==== GLOBAL ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-h1 {
+body {
+    background: #f9f9f9;
     color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+}
+
+/* ==== CONTAINER ==== */
+.container {
+    background: #fff;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* ==== TITLE ==== */
+h1 {
     text-align: center;
+    font-weight: 500;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* ==== FORM ==== */
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input {
+    flex: 1;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: border 0.2s;
+}
+
+form input:focus {
+    border-color: #888;
+    outline: none;
+}
+
+form button {
+    padding: 12px 20px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+form button:hover {
+    background: #555;
+}
+
+/* ==== TASK LIST ==== */
+#tasks {
+    list-style: none;
+}
+
+#tasks li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f3f3f3;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* ==== DELETE BUTTON ==== */
+button.delete {
+    background: transparent;
+    border: none;
+    color: #888;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+button.delete:hover {
+    color: #e74c3c;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 480px) {
+    form {
+        flex-direction: column;
+    }
+
+    form button {
+        width: 100%;
+    }
 }
